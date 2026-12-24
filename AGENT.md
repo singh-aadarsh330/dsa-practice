@@ -57,5 +57,15 @@ Short overview.
 - Only create or change files inside the chosen folder and its README.md.
 - Do not edit any other existing files.
 - Do not delete anything.
-- Do not run git commands.
 - Create exactly one problem per run.
+
+## Compile, test, and commit
+- Work in the problem folder. Compile with: javac Solution.java
+- Run with: java Solution
+- Commit ONLY if compilation succeeds and every test prints PASS.
+- If it fails, fix the code and retry, up to 2 attempts.
+- If it still fails, do not commit. Leave the files and report the error.
+- Stage only the new problem folder. Never use git add -A or git add .
+- Use separate commands, never && (the user is on Windows PowerShell).
+- Commit message: Add DSA problem: <ProblemName>
+- Push to origin main. Never force push. Never change other files.
