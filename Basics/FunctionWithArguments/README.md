@@ -1,18 +1,9 @@
-# Function With Arguments
+# Function with arguments
 
-## Problem Statement
-Given two integers `a` and `b`, write a function `argumentFunction(int a, int b)` that takes them as arguments and returns their sum.
+Pass two integers to `argumentFunction` and return their sum. The runnable examples cover positive, negative, zero, and mixed-sign inputs.
 
-- **Platform:** GeeksforGeeks
-- **Topic:** Basics / Functions
+O(1) time and extra space. The result uses Java `int` arithmetic.
 
-## Approach
-Accept `a` and `b` as method parameters and return `a + b`.
+[Java source](Solution.java) · Run `javac Solution.java` and then `java Solution` in this folder.
 
-## Complexity Analysis
-- **Time Complexity:** `O(1)`
-- **Space Complexity:** `O(1)`
-
-## Example
-- Input: `a = 2, b = 3`
-- Output: `5`
+[Back to Java fundamentals](../README.md)

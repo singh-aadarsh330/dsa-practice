@@ -1,38 +1,36 @@
-# 🧠 DSA Practice Repository: The Algorithmic Handbook
+# Data Structures and Algorithms Practice
 
-[![Java](https://img.shields.io/badge/Language-Java-orange.svg)](https://www.java.com/)
-[![Problems](https://img.shields.io/badge/Problems-300+-blue.svg)](https://github.com/singh-aadarsh330/dsa-practice)
-[![Streak](https://img.shields.io/badge/Consistency-Daily-success.svg)](https://github.com/singh-aadarsh330/dsa-practice)
+A Java practice collection organized by problem-solving pattern. The repository currently contains 35 Java implementations across eight topic directories. Some branches contain study notes and examples in Markdown alone. In other branches, the problem README and its implementation sit side by side.
 
-## 🚀 Overview
-Welcome to my comprehensive collection of Data Structures and Algorithms solutions. This repository serves as a technical log of my journey through 300+ competitive programming problems, focusing on clean code, optimal complexity, and deep conceptual understanding.
+## Topic map
 
-## 📁 Curriculum Coverage
+| Topic | Java files | Where to start |
+| --- | ---: | --- |
+| [ArrayList](ArrayList/README.md) | 1 | Resizable lists and a jagged-list column sum |
+| [Arrays](Arrays/README.md) | 8 | Matrix search and rotation, two pointers, window maximums, and heaps |
+| [Java fundamentals](Basics/README.md) | 11 | Arithmetic, bit operations, Java methods, and output formatting |
+| [HashMap](HashMap/README.md) | 2 | Vote frequencies and prefix-sum counts |
+| [Java concepts](Java-Concepts/README.md) | 2 | Core language notes, exceptions, and collections |
+| [Linked lists](LinkedList/README.md) | 5 | Cycle notes, pointer rewiring, and digit-list arithmetic |
+| [Searching](Searching/README.md) | 1 | Binary-search boundaries, matrix search, and book allocation |
+| [Strings](Strings/README.md) | 5 | Digit strings, parsing, substring windows, and dynamic programming |
 
-| Topic | Problems | Key Algorithms |
-|---|---|---|
-| **Arrays** | 65+ | Kadane's, Two Pointers, Sliding Window |
-| **Linked Lists** | 55+ | Floyd's Cycle, Merge Sort, Reversal |
-| **Strings** | 25+ | KMP, Rabin-Karp, Anagram Patterns |
-| **Search/Sort** | 15+ | Binary Search, Quick Sort, Heap Sort |
-| **Stacks/Queues** | 10+ | Monotonic Stack, Circular Queue |
+## Run an example
 
-## 💡 Learning Philosophy
-I follow a **Pattern-Based Learning** approach. Instead of memorizing solutions, I focus on identifying the underlying pattern (e.g., "Topological Sort" or "Sliding Window") to solve a broad class of problems.
+Install a JDK and work inside one problem directory at a time. Multiple exercises use the class name `Solution`, so compile each example separately.
 
-## 📖 What's Inside?
-- **✨ Clean Code**: Every solution is written with meaningful variable names and modular functions.
-- **📊 Complexity Analysis**: Detailed Time and Space complexity for every approach.
-- **📝 Documentation**: Professional READMEs for each topic explaining the core logic.
-- **🎯 Interview-Ready**: Solutions optimized for technical rounds at top product companies.
-
-## 🛠️ Usage
-Browse the folders by topic. Each folder contains the Java source files and a summary of the techniques used.
-
-```bash
-cd Arrays/
-# View solutions for array-based problems
+```sh
+cd Arrays/Sliding-Window/KSizedSubarrayMaximum
+javac Solution.java
+java Solution
 ```
 
----
-*If you find these solutions helpful, consider giving a ⭐ to support the repository!*
+This example prints the checks for three window sizes and inputs. Other exercises expose a method for an online judge or local harness. Some linked-list exercises also expect the judge's node class. Read the problem README before running or adapting a solution.
+
+## Suggested practice order
+
+1. Start with [Java fundamentals](Basics/README.md) and [array traversal](Arrays/Traversal/README.md).
+2. Compare [two pointers](Arrays/Two-Pointer/README.md), [sliding windows](Arrays/Sliding-Window/README.md), and [prefix sums with hashing](HashMap/Prefix-Sum-Hashing/README.md).
+3. Try [binary search on an answer](Searching/Binary-Search-on-Answer/README.md), then work through [string parsing](Strings/String-Parsing/README.md) or [linked-list reordering](LinkedList/Reordering/README.md).
+
+For each exercise, identify what the input guarantees, trace a worked example, and check which values or boundaries can change the result.

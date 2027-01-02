@@ -1,26 +1,9 @@
-# Print With Space
+# Print values with a space
 
-[![Difficulty](https://img.shields.io/badge/Difficulty-Basic-green?style=flat-square)](.)
-[![Language](https://img.shields.io/badge/Language-Java-red?style=flat-square)](.)
+Join two strings with a single space. For example, `Hello` and `World` produce `Hello World`.
 
-> Print two given strings separated by a single space.
+Time and output space scale with the number of characters written.
 
-## Problem
-Given two strings `a` and `b`, output them on the same line separated by a single space.
+[Java source](Solution.java) · Run `javac Solution.java` and then `java Solution` in this folder.
 
-**Example:**
-- Input: `a = "Hello", b = "World"`
-- Output: `Hello World`
-
-## Approach
-Concatenate `a`, `" "`, and `b` directly.
-
-## Complexity
-- Time: O(|a| + |b|)
-- Space: O(|a| + |b|)
-
-## Edge Cases
-- Single-character strings.
-- Empty strings.
-
-[Back to parent folder](../README.md)
+[Back to Input Output](../README.md)
