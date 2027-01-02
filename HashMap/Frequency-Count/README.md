@@ -1,9 +1,9 @@
-# Frequency-Count
+# Frequency Count
 
-## 📌 Description
-This folder contains problems and implementations related to **Frequency-Count**.
+Increment a per-key count for each item. Apply any tie-break rule at the point where you choose the result.
 
-## 📂 Contents
-- Problem statements
-- Java solutions
-- Approach and complexity analysis
+## Explore this branch
+
+- [Election winner with a tie-break](ElectionWinnerTieBreak/README.md) · Java solution
+
+[Back to HashMap](../README.md)

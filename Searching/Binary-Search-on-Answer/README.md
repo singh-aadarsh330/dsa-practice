@@ -1,9 +1,10 @@
-# Binary-Search-on-Answer
+# Binary Search on Answer
 
-## 📌 Description
-This folder contains problems and implementations related to **Binary-Search-on-Answer**.
+Binary-search a candidate value when feasibility changes in one direction across the search range. The book allocation exercise supplies a greedy feasibility check.
 
-## 📂 Contents
-- Problem statements
-- Java solutions
-- Approach and complexity analysis
+## Explore this branch
+
+- [Allocate minimum pages](AllocateMinimumPages/README.md) · Java solution
+- [Minimum time to make donuts](MinimumTimeToMakeDonuts/README.md) · Study notes
+
+[Back to Searching](../README.md)

@@ -1,26 +1,11 @@
-# Vowel or Not
+# Vowel or not
 
-[![Difficulty](https://img.shields.io/badge/Difficulty-Basic-green?style=flat-square)](.)
-[![Language](https://img.shields.io/badge/Language-Java-red?style=flat-square)](.)
+> **Try it** · `'E'` → `YES`, `'B'` → `NO`.
 
-> Determine whether a given English letter is a vowel or a consonant.
+**Approach.** Normalize the character to lowercase and check it against `a`, `e`, `i`, `o`, and `u`. Return `YES` for a vowel and `NO` otherwise.
 
-## Problem
-Given an English alphabet character `c`, return `"YES"` if it is a vowel (`a, e, i, o, u` in either case), otherwise return `"NO"`.
+**Complexity.** O(1) time and space.
 
-**Example:**
-- Input: `c = 'a'`
-- Output: `YES`
+[Java source](Solution.java) · Run `javac Solution.java` and then `java Solution` in this folder.
 
-## Approach
-Convert `c` to lowercase with `Character.toLowerCase(c)` and check equality against `'a'`, `'e'`, `'i'`, `'o'`, and `'u'`.
-
-## Complexity
-- Time: O(1)
-- Space: O(1)
-
-## Edge Cases
-- Both uppercase and lowercase vowels.
-- Consonants in either case.
-
-[Back to parent folder](../README.md)
+[Back to Input Output](../README.md)

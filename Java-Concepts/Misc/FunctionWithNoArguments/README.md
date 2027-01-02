@@ -1,25 +1,11 @@
-# Function With No Arguments
+# Function with no arguments
 
-[![Difficulty](https://img.shields.io/badge/Difficulty-Basic-green?style=flat-square)](.)
-[![Language](https://img.shields.io/badge/Language-Java-red?style=flat-square)](.)
+> **Try it** · `helloFunction()` → `"Hello"`.
 
-> Define and call a simple Java method with no parameters.
+**Approach.** Call `helloFunction()` with no inputs and return the string `Hello`. The accompanying `main` method exercises the return value.
 
-## Problem
-Write a function `helloFunction()` that takes no arguments and prints/returns `"Hello"`.
+**Complexity.** O(1) time and extra space.
 
-**Example:**
-- Input: None
-- Output: `Hello`
+[Java source](Solution.java) · Run `javac Solution.java` and then `java Solution` in this folder.
 
-## Approach
-Declare a `public static String helloFunction()` method with an empty parameter list that returns `"Hello"`.
-
-## Complexity
-- Time: O(1)
-- Space: O(1)
-
-## Edge Cases
-- No input arguments are passed to the function.
-
-[Back to parent folder](../README.md)
+[Back to Other exercises](../README.md)

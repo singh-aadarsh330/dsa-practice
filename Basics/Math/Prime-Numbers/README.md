@@ -1,9 +1,9 @@
-# Prime-Numbers
+# Prime Numbers
 
-## 📌 Description
-This folder contains problems and implementations related to **Prime-Numbers**.
+Trial division only needs to test through the square root, since a larger factor must pair with a smaller one. The exercise checks successive candidates for the next prime.
 
-## 📂 Contents
-- Problem statements
-- Java solutions
-- Approach and complexity analysis
+## Explore this branch
+
+- [Next prime number](NextPrimeNumber/README.md) · Java solution
+
+[Back to Math](../README.md)

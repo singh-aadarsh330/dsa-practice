@@ -1,9 +1,10 @@
-# Misc
+# Other exercises
 
-## 📌 Description
-This folder contains problems and implementations related to **Misc**.
+Practice arithmetic and condition ordering with small, focused methods.
 
-## 📂 Contents
-- Problem statements
-- Java solutions
-- Approach and complexity analysis
+## Explore this branch
+
+- [Evaluate a formula](EvaluateFormulae/README.md) · Java solution
+- [FizzBuzz](FizzBuzz/README.md) · Java solution
+
+[Back to Math](../README.md)
