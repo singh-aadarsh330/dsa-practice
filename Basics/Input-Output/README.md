@@ -2,7 +2,7 @@
 
 Practice how Java values are converted into text, spaced, and printed. Compare the expected output character by character when formatting matters.
 
-## Contents
+## Explore this branch
 
 - [Concatenate integers](ConcatenateIntegers/README.md) · Java solution
 - [Print words on separate lines](PrintWithNewLine/README.md) · Java solution

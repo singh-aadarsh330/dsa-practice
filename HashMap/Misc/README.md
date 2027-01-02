@@ -1,7 +1,5 @@
 # Other exercises
 
-This topic is reserved for map examples outside the frequency, subarray, and complement patterns.
-
-This folder contains study notes.
+**Key idea.** This topic is reserved for map examples outside the frequency, subarray, and complement patterns.
 
 [Back to HashMap](../README.md)

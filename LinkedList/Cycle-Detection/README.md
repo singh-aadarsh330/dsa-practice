@@ -2,7 +2,7 @@
 
 Use fast and slow pointers to reason about whether a linked list has a cycle and where it starts.
 
-## Contents
+## Explore this branch
 
 - [Cycle Length](Cycle-Length/README.md) · Study notes
 - [Detect Cycle](Detect-Cycle/README.md) · Study notes

@@ -2,7 +2,7 @@
 
 Change the comparison and boundary updates to find a first position, last position, or threshold. Check whether the linked exercise actually implements binary search.
 
-## Contents
+## Explore this branch
 
 - [First Last Occurrence](First-Last-Occurrence/README.md) · Study notes
 - [Lower Bound](Lower-Bound/README.md) · Study notes

@@ -2,7 +2,7 @@
 
 Compare in-place comparison sorts with count-based sorting. The heap exercise keeps only the largest candidates seen so far.
 
-## Contents
+## Explore this branch
 
 - [Bubble Sort](Bubble-Sort/README.md) · Study notes
 - [Counting Sort](Counting-Sort/README.md) · Study notes

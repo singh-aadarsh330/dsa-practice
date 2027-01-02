@@ -2,7 +2,7 @@
 
 Use these notes and exercises to review integer division, divisibility, modular arithmetic, primality, and digit manipulation.
 
-## Contents
+## Explore this branch
 
 - [GCD and LCM](GCD-LCM/README.md) · Study notes
 - [Other exercises](Misc/README.md) · 2 Java files

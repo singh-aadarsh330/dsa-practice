@@ -2,7 +2,7 @@
 
 Practice arithmetic and condition ordering with small, focused methods.
 
-## Contents
+## Explore this branch
 
 - [Evaluate a formula](EvaluateFormulae/README.md) · Java solution
 - [FizzBuzz](FizzBuzz/README.md) · Java solution

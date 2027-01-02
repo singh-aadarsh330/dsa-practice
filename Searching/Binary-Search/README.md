@@ -2,7 +2,7 @@
 
 Reduce an ordered range around the midpoint. Decide whether the interval is closed or half-open and update both bounds consistently.
 
-## Contents
+## Explore this branch
 
 - [Iterative](Iterative/README.md) · Study notes
 - [Recursive](Recursive/README.md) · Study notes

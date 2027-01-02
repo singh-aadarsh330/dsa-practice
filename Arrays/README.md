@@ -4,16 +4,18 @@ Practice indexed traversal, sorting, prefix sums, two pointers, and windows. The
 
 ## Topics
 
-- [Insertion Deletion](Insertion-Deletion/README.md) · Study notes
-- [Matrix](Matrix/README.md) · 3 Java files
-- [Other exercises](Misc/README.md) · Study notes
-- [Prefix Sum](Prefix-Sum/README.md) · Study notes
-- [Searching](Searching/README.md) · 1 Java file
-- [Sliding Window](Sliding-Window/README.md) · 1 Java file
-- [Sorting](Sorting/README.md) · 1 Java file
-- [Subarrays](Subarrays/README.md) · Study notes
-- [Traversal](Traversal/README.md) · Study notes
-- [Two Pointer](Two-Pointer/README.md) · 2 Java files
+| Explore | What’s inside |
+| --- | --- |
+| [Insertion Deletion](Insertion-Deletion/README.md) | Study notes |
+| [Matrix](Matrix/README.md) | 3 Java files |
+| [Other exercises](Misc/README.md) | Study notes |
+| [Prefix Sum](Prefix-Sum/README.md) | Study notes |
+| [Searching](Searching/README.md) | 1 Java file |
+| [Sliding Window](Sliding-Window/README.md) | 1 Java file |
+| [Sorting](Sorting/README.md) | 1 Java file |
+| [Subarrays](Subarrays/README.md) | Study notes |
+| [Traversal](Traversal/README.md) | Study notes |
+| [Two Pointer](Two-Pointer/README.md) | 2 Java files |
 
 ## Start here
 

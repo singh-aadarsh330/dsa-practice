@@ -2,7 +2,7 @@
 
 Define what each state represents before filling it. For a common substring, a mismatch resets the current matching run.
 
-## Contents
+## Explore this branch
 
 - [Longest common substring](Longest-Common-Substring/README.md) · Java solution
 

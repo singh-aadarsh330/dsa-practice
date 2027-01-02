@@ -2,7 +2,7 @@
 
 Change the comparison and boundary updates to find a first position, last position, or threshold. Check whether the linked exercise actually implements binary search.
 
-## Contents
+## Explore this branch
 
 - [Kth missing positive number](Kth-Missing-Element/README.md) · Java solution
 

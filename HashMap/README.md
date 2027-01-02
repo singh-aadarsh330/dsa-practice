@@ -4,14 +4,16 @@ Track frequencies and previously seen values with key-based lookup. The implemen
 
 ## Topics
 
-- [Anagram Problems](Anagram-Problems/README.md) · Study notes
-- [Java fundamentals](Basics/README.md) · Study notes
-- [Custom Key](Custom-Key/README.md) · Study notes
-- [Frequency Count](Frequency-Count/README.md) · 1 Java file
-- [Other exercises](Misc/README.md) · Study notes
-- [Prefix Sum Hashing](Prefix-Sum-Hashing/README.md) · 1 Java file
-- [Subarray Problems](Subarray-Problems/README.md) · Study notes
-- [Two Sum Type](Two-Sum-Type/README.md) · Study notes
+| Explore | What’s inside |
+| --- | --- |
+| [Anagram Problems](Anagram-Problems/README.md) | Study notes |
+| [Java fundamentals](Basics/README.md) | Study notes |
+| [Custom Key](Custom-Key/README.md) | Study notes |
+| [Frequency Count](Frequency-Count/README.md) | 1 Java file |
+| [Other exercises](Misc/README.md) | Study notes |
+| [Prefix Sum Hashing](Prefix-Sum-Hashing/README.md) | 1 Java file |
+| [Subarray Problems](Subarray-Problems/README.md) | Study notes |
+| [Two Sum Type](Two-Sum-Type/README.md) | Study notes |
 
 ## Start here
 

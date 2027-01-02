@@ -4,13 +4,15 @@ Small Java exercises for control flow, arithmetic, formatting, bit operations, a
 
 ## Topics
 
-- [Bit Manipulation](Bit-Manipulation/README.md) · 1 Java file
-- [Function with arguments](FunctionWithArguments/README.md) · Java exercise
-- [Input Output](Input-Output/README.md) · 4 Java files
-- [Math](Math/README.md) · 4 Java files
-- [Recursion](Recursion/README.md) · 1 Java file
-- [Space Complexity](Space-Complexity/README.md) · Study notes
-- [Time Complexity](Time-Complexity/README.md) · Study notes
+| Explore | What’s inside |
+| --- | --- |
+| [Bit Manipulation](Bit-Manipulation/README.md) | 1 Java file |
+| [Function with arguments](FunctionWithArguments/README.md) | Java exercise |
+| [Input Output](Input-Output/README.md) | 4 Java files |
+| [Math](Math/README.md) | 4 Java files |
+| [Recursion](Recursion/README.md) | 1 Java file |
+| [Space Complexity](Space-Complexity/README.md) | Study notes |
+| [Time Complexity](Time-Complexity/README.md) | Study notes |
 
 ## Start here
 

@@ -2,7 +2,7 @@
 
 Increment a per-key count for each item. Apply any tie-break rule at the point where you choose the result.
 
-## Contents
+## Explore this branch
 
 - [Election winner with a tie-break](ElectionWinnerTieBreak/README.md) · Java solution
 

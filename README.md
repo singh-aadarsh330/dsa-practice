@@ -2,6 +2,8 @@
 
 A Java practice collection organized by problem-solving pattern. The repository currently contains 35 Java implementations across eight topic directories. Some branches contain study notes and examples in Markdown alone. In other branches, the problem README and its implementation sit side by side.
 
+[Browse topics](#topic-map) · [Run an example](#run-an-example) · [Follow a practice path](#suggested-practice-order)
+
 ## Topic map
 
 | Topic | Java files | Where to start |
@@ -25,9 +27,24 @@ javac Solution.java
 java Solution
 ```
 
-This example prints the checks for three window sizes and inputs. Other exercises expose a method for an online judge or local harness. Some linked-list exercises also expect the judge's node class. Read the problem README before running or adapting a solution.
+The first sample prints:
+
+```text
+PASS: Example 1 -> [3, 3, 4, 5, 5, 5, 6]
+```
+
+The demo also checks a window of size one and a window that spans the entire array. Other exercises expose a method for an online judge or local harness. Some linked-list exercises also expect the judge's node class. Read the problem README before running or adapting a solution.
 
 ## Suggested practice order
+
+```mermaid
+flowchart LR
+    A["Java fundamentals"] --> B["Arrays and strings"]
+    B --> C["Two pointers and windows"]
+    B --> D["Prefix sums and hashing"]
+    C --> E["Binary search and linked lists"]
+    D --> E
+```
 
 1. Start with [Java fundamentals](Basics/README.md) and [array traversal](Arrays/Traversal/README.md).
 2. Compare [two pointers](Arrays/Two-Pointer/README.md), [sliding windows](Arrays/Sliding-Window/README.md), and [prefix sums with hashing](HashMap/Prefix-Sum-Hashing/README.md).

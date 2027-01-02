@@ -2,7 +2,7 @@
 
 Use masks and bitwise operators to examine the binary representation of integers. The power-of-two exercise pairs a one-bit test with a positivity check.
 
-## Contents
+## Explore this branch
 
 - [Power of two](PowerOfTwo/README.md) · Java solution
 

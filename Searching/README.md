@@ -4,13 +4,15 @@ Compare direct lookup, binary search over sorted data, and binary search over a 
 
 ## Topics
 
-- [Binary Search on Answer](Binary-Search-on-Answer/README.md) · 1 Java file
-- [Binary Search](Binary-Search/README.md) · Study notes
-- [Linear Search](Linear-Search/README.md) · Study notes
-- [Matrix Search](Matrix-Search/README.md) · Study notes
-- [Other exercises](Misc/README.md) · Study notes
-- [Range Search](Range-Search/README.md) · Study notes
-- [Ternary Search](Ternary-Search/README.md) · Study notes
+| Explore | What’s inside |
+| --- | --- |
+| [Binary Search on Answer](Binary-Search-on-Answer/README.md) | 1 Java file |
+| [Binary Search](Binary-Search/README.md) | Study notes |
+| [Linear Search](Linear-Search/README.md) | Study notes |
+| [Matrix Search](Matrix-Search/README.md) | Study notes |
+| [Other exercises](Misc/README.md) | Study notes |
+| [Range Search](Range-Search/README.md) | Study notes |
+| [Ternary Search](Ternary-Search/README.md) | Study notes |
 
 ## Start here
 

@@ -2,7 +2,7 @@
 
 Catch exceptions where code can respond meaningfully. Use specific exception types and account for cleanup with `finally` or try-with-resources.
 
-## Contents
+## Explore this branch
 
 - [Custom Exceptions](Custom-Exceptions/README.md) · Study notes
 - [Try Catch](Try-Catch/README.md) · Study notes

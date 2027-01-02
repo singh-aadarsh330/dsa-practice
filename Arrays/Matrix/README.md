@@ -2,7 +2,7 @@
 
 Check whether an algorithm assumes a square or rectangular matrix. Traversal, in-place rotation, and sorted-matrix search use different assumptions.
 
-## Contents
+## Explore this branch
 
 - [Matrix Traversal](Matrix-Traversal/README.md) · Study notes
 - [Rotate Matrix](Rotate-Matrix/README.md) · 1 Java file

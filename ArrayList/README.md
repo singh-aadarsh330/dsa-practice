@@ -4,14 +4,16 @@ Resizable lists, array conversions, and scans. Start with indexed operations, th
 
 ## Topics
 
-- [Java fundamentals](Basics/README.md) · Study notes
-- [Conversion](Conversion/README.md) · Study notes
-- [Frequency Problems](Frequency-Problems/README.md) · Study notes
-- [Other exercises](Misc/README.md) · 1 Java file
-- [Searching](Searching/README.md) · Study notes
-- [Sorting](Sorting/README.md) · Study notes
-- [Traversal](Traversal/README.md) · Study notes
-- [Two Pointer](Two-Pointer/README.md) · Study notes
+| Explore | What’s inside |
+| --- | --- |
+| [Java fundamentals](Basics/README.md) | Study notes |
+| [Conversion](Conversion/README.md) | Study notes |
+| [Frequency Problems](Frequency-Problems/README.md) | Study notes |
+| [Other exercises](Misc/README.md) | 1 Java file |
+| [Searching](Searching/README.md) | Study notes |
+| [Sorting](Sorting/README.md) | Study notes |
+| [Traversal](Traversal/README.md) | Study notes |
+| [Two Pointer](Two-Pointer/README.md) | Study notes |
 
 ## Start here
 

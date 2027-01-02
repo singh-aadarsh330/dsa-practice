@@ -4,10 +4,12 @@ Work through digit-by-digit arithmetic, sliding windows, parsing, and dynamic pr
 
 ## Topics
 
-- [Binary Strings](Binary-Strings/README.md) · 1 Java file
-- [Dynamic Programming](Dynamic-Programming/README.md) · 1 Java file
-- [Sliding Window](Sliding-Window/README.md) · 1 Java file
-- [String Parsing](String-Parsing/README.md) · 2 Java files
+| Explore | What’s inside |
+| --- | --- |
+| [Binary Strings](Binary-Strings/README.md) | 1 Java file |
+| [Dynamic Programming](Dynamic-Programming/README.md) | 1 Java file |
+| [Sliding Window](Sliding-Window/README.md) | 1 Java file |
+| [String Parsing](String-Parsing/README.md) | 2 Java files |
 
 ## Start here
 

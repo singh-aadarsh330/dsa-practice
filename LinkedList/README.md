@@ -4,14 +4,16 @@ Study head changes, pointer rewiring, fast and slow pointers, and the cost of tr
 
 ## Topics
 
-- [Cycle Detection](Cycle-Detection/README.md) · Study notes
-- [Other exercises](Misc/README.md) · 2 Java files
-- [Reordering](Reordering/README.md) · 2 Java files
-- [Reversal](Reversal/README.md) · Study notes
-- [Sorting](Sorting/README.md) · 1 Java file
-- [Traversal](Traversal/README.md) · Study notes
-- [Two Pointer](Two-Pointer/README.md) · Study notes
-- [Value Manipulation](Value-Manipulation/README.md) · Study notes
+| Explore | What’s inside |
+| --- | --- |
+| [Cycle Detection](Cycle-Detection/README.md) | Study notes |
+| [Other exercises](Misc/README.md) | 2 Java files |
+| [Reordering](Reordering/README.md) | 2 Java files |
+| [Reversal](Reversal/README.md) | Study notes |
+| [Sorting](Sorting/README.md) | 1 Java file |
+| [Traversal](Traversal/README.md) | Study notes |
+| [Two Pointer](Two-Pointer/README.md) | Study notes |
+| [Value Manipulation](Value-Manipulation/README.md) | Study notes |
 
 ## Start here
 

@@ -2,7 +2,7 @@
 
 Use these notes to distinguish how objects expose behavior, hide state, inherit contracts, and dispatch methods.
 
-## Contents
+## Explore this branch
 
 - [Abstraction](Abstraction/README.md) · Study notes
 - [Encapsulation](Encapsulation/README.md) · Study notes

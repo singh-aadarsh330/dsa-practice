@@ -1,7 +1,5 @@
 # Abstraction
 
-Expose operations that describe what a component does. Keep callers independent of details that can change behind that interface.
-
-This folder contains study notes.
+**Key idea.** Expose operations that describe what a component does. Keep callers independent of details that can change behind that interface.
 
 [Back to Object-oriented programming](../README.md)

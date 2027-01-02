@@ -1,8 +1,10 @@
 # Kth missing positive number
 
-Walk positive integers and advance through the sorted input when the next value is present. Once the input is exhausted, use the remaining missing count to compute the answer directly.
+> **Try it** · `[2, 3, 4, 7, 11]` with `k = 5` → `9`.
 
-O(n + k) worst-case time and O(1) extra space. The current method assumes a nonempty array of distinct positive integers in increasing order.
+**Approach.** Walk positive integers and advance through the sorted input when the next value is present. Once the input is exhausted, use the remaining missing count to compute the answer directly.
+
+**Complexity.** O(n + k) worst-case time and O(1) extra space. The current method assumes a nonempty array of distinct positive integers in increasing order.
 
 [Java source](Solution.java)
 

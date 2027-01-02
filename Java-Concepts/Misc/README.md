@@ -2,7 +2,7 @@
 
 Small standalone Java language examples live here.
 
-## Contents
+## Explore this branch
 
 - [Function with no arguments](FunctionWithNoArguments/README.md) · Java solution
 
